@@ -1,78 +1,60 @@
 {
-  "updated": "2026-11-30T08:04:49+08:00",
+  "updated": "2026-12-01T08:09:25+08:00",
   "source": "中国新闻网 滚动新闻",
   "items": [
     {
-      "title": "3小时演出撬动72小时消费，北京冬日演艺经济火了！",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739725.shtml",
+      "title": "同江边检开通绿色通道 救助跨境急症务工人员",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740334.shtml",
+      "source": "中新网·社会",
+      "time": "11-30 22:42"
+    },
+    {
+      "title": "北京出台工作方案促旅行服务出口和入境消费",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740307.shtml",
       "source": "中新网·财经",
-      "time": "11-29 19:53"
+      "time": "11-30 21:46"
     },
     {
-      "title": "冬日北京演艺经济掀起消费热浪",
-      "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739674.shtml",
+      "title": "17.7万名外卖骑手成食品安全监督员 8.4万个问题线索被核查处置",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740308.shtml",
+      "source": "中新网·社会",
+      "time": "11-30 21:45"
+    },
+    {
+      "title": "中国超110个国家气象站刷新11月下旬最高气温历史极值",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740297.shtml",
+      "source": "中新网·社会",
+      "time": "11-30 21:41"
+    },
+    {
+      "title": "广东气温逐渐回升 全省最高气温达27.3℃",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740263.shtml",
+      "source": "中新网·社会",
+      "time": "11-30 21:11"
+    },
+    {
+      "title": "瑞梅铁路广东段平远站站区综合信号楼顺利封顶",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740261.shtml",
       "source": "中新网·财经",
-      "time": "11-29 19:39"
+      "time": "11-30 21:10"
     },
     {
-      "title": "拿什么捆住恶意差评的“黑手”",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739817.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 07:59"
+      "title": "济南三年新增学位10万余个 夯实基础教育“底盘”",
+      "url": "https://www.chinanews.com.cn/edu/2026/11-30/10740225.shtml",
+      "source": "中新网·教育",
+      "time": "11-30 20:01"
     },
     {
-      "title": "打乱节奏、形成“路障”、诱发“路怒”——“龟速车” 应规束",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739815.shtml",
+      "title": "新修订《苏州市阳澄湖水源水质保护条例》将于12月1日起施行",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740219.shtml",
       "source": "中新网·社会",
-      "time": "11-30 07:50"
+      "time": "11-30 19:48"
     },
     {
-      "title": "私改电动自行车，为何屡禁不止",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739812.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 07:38"
-    },
-    {
-      "title": "休息日5小时不回工作消息被开除，“在线待命”的边界在哪？",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739811.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 07:32"
-    },
-    {
-      "title": "“10元快剪”走红，“小生意”何以越做越大？",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 07:26"
-    },
-    {
-      "title": "AI正悄悄“接管”作业，家长“管不管”？",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739807.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 07:21"
-    },
-    {
-      "title": "多地中小学探索推迟到校时间 取消早读让孩子多睡一会儿",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 06:07"
-    },
-    {
-      "title": "明日起个税专项附加扣除开始确认！这些易错点要注意",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml",
-      "source": "中新网·社会",
-      "time": "11-30 05:58"
-    },
-    {
-      "title": "奶粉罐里藏了120克黄金寄出去？警惕诈骗新套路！",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739781.shtml",
-      "source": "中新网·社会",
-      "time": "11-29 23:02"
-    },
-    {
-      "title": "第四届“中医药前沿交叉技术”博士后学术交流活动在漳州开幕",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739764.shtml",
-      "source": "中新网·社会",
-      "time": "11-29 21:55"
+      "title": "探索破解中国式居家养老困局 海港人寿发布“乐养宜家”居家养老服务体系",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740167.shtml",
+      "source": "中新网·财经",
+      "time": "11-30 17:24"
     }
   ]
 }
